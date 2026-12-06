@@ -1,0 +1,96 @@
+=== 2026-12-05T23:04:14Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          15              15              0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          25              25              0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          24              24              0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 0
+
+=== 2026-12-05T23:04:27Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          15              295             280             seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          27              505             478             seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          24              464             440             seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 1198
+
+=== 2026-12-05T23:04:39Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          43              295             252             seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          40              505             465             seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          179             464             285             seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 1002
+
+=== 2026-12-05T23:04:51Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          43              295             252             seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          40              505             465             seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          381             464             83              seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 800
+
+=== 2026-12-05T23:06:23Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          295             295             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          505             505             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          464             464             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 0
+
+=== 2026-12-05T23:06:35Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          295             295             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          505             505             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          464             464             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 0
+
+=== 2026-12-05T23:06:47Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          295             295             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          505             505             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          464             464             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 0
+
+=== 2026-12-05T23:06:59Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          295             295             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          505             505             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          464             464             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 0
+
+=== 2026-12-05T23:07:12Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          295             295             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          505             505             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          464             464             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 0
+
+=== 2026-12-05T23:07:24Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          295             295             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          505             505             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          464             464             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 0
+
+=== 2026-12-05T23:07:36Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          295             295             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          505             505             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          464             464             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 0
+
+=== 2026-12-05T23:07:48Z  grupo=mesatech-seguimiento-solicitudes ===
+
+GROUP                            TOPIC                     PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                        HOST            CLIENT-ID
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 2          295             295             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 1          505             505             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+mesatech-seguimiento-solicitudes mesatech.solicitud.creada 0          464             464             0               seguimiento-0-948e87d9-bebb-48db-84e6-f672c542a2c6 /172.31.27.153  seguimiento-0
+TOTAL LAG grupo mesatech-seguimiento-solicitudes = 0
+
